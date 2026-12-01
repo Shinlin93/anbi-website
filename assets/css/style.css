@@ -245,27 +245,14 @@ nav.nav-links a.active::after { width: 100%; }
 
 /* ---------- CLIENTS (components/clients.html) ---------- */
 .clients-section { background: var(--warm-white); }
-.clients-head { max-width: 640px; margin-bottom: 52px; }
-.clients-head h2 { font-size: 32px; }
-.client-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  overflow: hidden;
+.clients-head { max-width: 980px; margin-bottom: 8px; }
+/* One large sentence: connecting words in warm slate (5.5:1 on off-white),
+   client types in navy so they carry the read. */
+.clients-statement {
+  font-size: clamp(26px, 3.4vw, 42px); line-height: 1.38; letter-spacing: -0.02em;
+  font-weight: 700; color: var(--slate);
 }
-.client-item {
-  display: flex; align-items: center; gap: 12px;
-  padding: 28px 30px; background: var(--white);
-  font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 16px; color: var(--navy-deep);
-  transition: background .2s ease;
-}
-.client-item:hover { background: var(--soft-blue); }
-.client-item::before {
-  content: ""; width: 7px; height: 7px; border-radius: 50%; flex: 0 0 auto;
-  background: var(--gold);
-}
+.clients-statement strong { color: var(--navy-deep); font-weight: 800; }
 
 /*logo berjalan*/
 
@@ -777,7 +764,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .nav-toggle { display: flex; }
   .about-grid { grid-template-columns: 1fr; gap: 44px; }
   .about-photo { order: -1; min-height: 280px; }
-  .client-grid { grid-template-columns: repeat(2, 1fr); }
   .why-grid-2col { grid-template-columns: 1fr; gap: 36px; }
   .why-intro { position: static; }
   .why-checklist { grid-template-columns: 1fr; }
@@ -813,7 +799,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .svc-item { padding: 0 18px; }
   .svc-panel { flex-direction: column; align-items: flex-start; gap: 20px; padding: 0 0 22px 0; }
   .svc-panel ul { grid-template-columns: 1fr; }
-  .client-grid { grid-template-columns: 1fr; }
   .workflow-steps { grid-template-columns: 1fr; row-gap: 36px; }
   .legal-grid { grid-template-columns: 1fr; }
   .action-block { padding: 72px 0; }

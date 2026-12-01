@@ -78,6 +78,17 @@ const TRANSLATIONS_EN = {
   'Manufaktur & Industri': 'Manufacturing & Industry',
   'Profesional & Ekspatriat': 'Professionals & Expatriates',
   'Client Kami': 'Our Clients',
+  'Kami melayani': 'We serve',
+  'UMKM': 'small businesses',
+  'startup': 'startups',
+  'CV dan firma': 'partnerships (CV and firma)',
+  'PT': 'limited companies (PT)',
+  'yayasan': 'foundations',
+  'koperasi': 'cooperatives',
+  'perusahaan dagang': 'trading companies',
+  'manufaktur': 'manufacturers',
+  ', hingga': ', as well as',
+  'profesional dan ekspatriat': 'professionals and expatriates',
 
   /* Homepage: why ANBI */
   'Delapan alasan pelaku usaha memilih ANBI sebagai mitra legalitas mereka.': 'Eight reasons businesses choose ANBI as their legal partner.',
