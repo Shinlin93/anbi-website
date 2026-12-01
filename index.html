@@ -96,55 +96,107 @@
         <h2>Solusi Satu Pintu untuk Legalitas &amp; Administrasi Bisnis</h2>
       </div>
     </div>
-    <div class="services-grid reveal">
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M6 3h9l5 5v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v5h5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        </span>
-        <h4>Pendirian Perusahaan</h4>
-      </div>
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 12 4l8 8.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 11v9h12v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-        <h4>Perizinan Usaha</h4>
-      </div>
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M3 10h18M6 10V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4M5 10v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-        <h4>Akuntansi &amp; Pajak</h4>
-      </div>
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16.5 8.5a3 3 0 0 1 0 5.9M20 20a5.5 5.5 0 0 0-4.2-5.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        </span>
-        <h4>HR &amp; Payroll</h4>
-      </div>
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" stroke="currentColor" stroke-width="1.6"/></svg>
-        </span>
-        <h4>Layanan Ekspatriat</h4>
-      </div>
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M9 12.5 11.2 15 16 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3.5 4.5 6.5v5.4c0 4.6 3.1 7.6 7.5 9 4.4-1.4 7.5-4.4 7.5-9V6.5L12 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-        </span>
-        <h4>Audit dan Kepabeanan</h4>
-      </div>
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h11l5 5v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 12h8M8 16h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        </span>
-        <h4>Konsultasi Bisnis</h4>
-      </div>
-      <div class="service-card">
-        <span class="service-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M7 3h7l4 4v14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v4h4" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 13h6M9 16.5h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        </span>
-        <h4>Legal &amp; Dokumen</h4>
-      </div>
+    <!-- Icons: Tabler Icons (MIT License), https://tabler.io/icons -->
+    <!-- Accordion: native <details> so it works with keyboard and without JS.
+         name="layanan" lets modern browsers keep only one row open at a time. -->
+    <div class="svc-accordion reveal">
+      <details class="svc-item" name="layanan" open>
+        <summary><span class="svc-num">01</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M5 8v-3a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2h-5"/><path d="M3 14a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/><path d="M4.5 17l-1.5 5l3 -1.5l3 1.5l-1.5 -5"/></svg></span><span class="svc-name">Pendirian Perusahaan</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Pendirian PT Lokal, PT PMA, CV, dan Yayasan</li>
+            <li>Penyusunan anggaran dasar bersama notaris</li>
+            <li>Pengurusan akta dan SK Kemenkumham</li>
+            <li>Penerbitan NPWP Badan dan dokumen resmi</li>
+          </ul>
+          <a class="svc-link" href="/services/#pendirian-perusahaan">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
+      <details class="svc-item" name="layanan">
+        <summary><span class="svc-num">02</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M21 17.85h-18c0 -4.05 1.421 -4.05 3.79 -4.05c5.21 0 1.21 -4.59 1.21 -6.8a4 4 0 1 1 8 0c0 2.21 -4 6.8 1.21 6.8c2.369 0 3.79 0 3.79 4.05"/><path d="M5 21h14"/></svg></span><span class="svc-name">Perizinan Usaha</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Pengurusan Nomor Induk Berusaha (NIB)</li>
+            <li>Sertifikat Standar dan izin sektoral</li>
+            <li>Persyaratan teknis dan kajian pendukung</li>
+            <li>PBG, SLF, dan izin lingkungan</li>
+          </ul>
+          <a class="svc-link" href="/services/#perizinan-usaha">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
+      <details class="svc-item" name="layanan">
+        <summary><span class="svc-num">03</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 14l6 -6"/><path d="M9 8.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor"/><path d="M14 13.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor"/><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2"/></svg></span><span class="svc-name">Akuntansi &amp; Pajak</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Cost accounting dan pembukuan</li>
+            <li>Penyusunan laporan keuangan</li>
+            <li>Pelaporan PPN serta SPT Masa dan Tahunan</li>
+            <li>Perencanaan pajak (tax planning)</li>
+          </ul>
+          <a class="svc-link" href="/services/#akuntansi-pajak">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
+      <details class="svc-item" name="layanan">
+        <summary><span class="svc-num">04</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"/><path d="M8 21v-1a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v1"/><path d="M15 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"/><path d="M17 10h2a2 2 0 0 1 2 2v1"/><path d="M5 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"/><path d="M3 13v-1a2 2 0 0 1 2 -2h2"/></svg></span><span class="svc-name">HR &amp; Payroll</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Kalkulasi gaji dan payroll bulanan</li>
+            <li>Pemotongan serta pelaporan PPh 21</li>
+            <li>Administrasi BPJS Kesehatan dan Ketenagakerjaan</li>
+            <li>Penyusunan Peraturan Perusahaan (PP)</li>
+          </ul>
+          <a class="svc-link" href="/services/#hr-payroll">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
+      <details class="svc-item" name="layanan">
+        <summary><span class="svc-num">05</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14.639 10.258l4.83 -1.294a2 2 0 1 1 1.035 3.863l-14.489 3.883l-4.45 -5.02l2.897 -.776l2.45 1.414l2.897 -.776l-3.743 -6.244l2.898 -.777l5.675 5.727"/><path d="M3 21h18"/></svg></span><span class="svc-name">Layanan Ekspatriat</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Pengurusan RPTKA</li>
+            <li>Visa kerja dan KITAS</li>
+            <li>SKTT dan dokumen keimigrasian</li>
+            <li>Pendampingan kepatuhan TKA</li>
+          </ul>
+          <a class="svc-link" href="/services/#layanan-ekspatriat">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
+      <details class="svc-item" name="layanan">
+        <summary><span class="svc-num">06</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M12 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v4.5"/><path d="M14 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"/><path d="M18.5 19.5l2.5 2.5"/></svg></span><span class="svc-name">Audit dan Kepabeanan</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Audit internal dan compliance review</li>
+            <li>Pemeriksaan administrasi dan pembukuan</li>
+            <li>Peninjauan legalitas korporasi</li>
+            <li>Pendampingan audit eksternal, tender, dan LKPM</li>
+            <li>Konsultan Kepabeanan</li>
+          </ul>
+          <a class="svc-link" href="/services/#audit-kepabeanan">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
+      <details class="svc-item" name="layanan">
+        <summary><span class="svc-num">07</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 12v-4"/><path d="M15 12v-2"/><path d="M12 12v-1"/><path d="M3 4h18"/><path d="M4 4v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-10"/><path d="M12 16v4"/><path d="M9 20h6"/></svg></span><span class="svc-name">Konsultasi Bisnis</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Penataan struktur perusahaan</li>
+            <li>Analisis kelayakan dan risiko bisnis</li>
+            <li>Konsultasi retainer dan ad-hoc</li>
+            <li>Rekomendasi strategi ekspansi</li>
+          </ul>
+          <a class="svc-link" href="/services/#konsultasi-bisnis">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
+      <details class="svc-item" name="layanan">
+        <summary><span class="svc-num">08</span><span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 20l10 0"/><path d="M6 6l6 -1l6 1"/><path d="M12 3l0 17"/><path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0"/><path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0"/></svg></span><span class="svc-name">Legal &amp; Dokumen</span><span class="svc-toggle" aria-hidden="true"></span></summary>
+        <div class="svc-panel">
+          <ul>
+            <li>Draft dan review perjanjian kerja sama</li>
+            <li>Perjanjian khusus dan nominee</li>
+            <li>Risalah RUPS dan dokumen korporasi</li>
+            <li>Pendaftaran HKI dan Merek Dagang</li>
+          </ul>
+          <a class="svc-link" href="/services/#legal-dokumen">Lihat detail layanan <span aria-hidden="true">→</span></a>
+        </div>
+      </details>
     </div>
     <div class="services-actions reveal">
       <a href="/services/" class="btn btn-outline-navy">Lihat Semua Layanan</a>

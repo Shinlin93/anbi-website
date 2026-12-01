@@ -58,6 +58,7 @@ const TRANSLATIONS_EN = {
   'Konsultasi Bisnis': 'Business Consulting',
   'Legal & Dokumen': 'Legal & Documents',
   'Lihat Semua Layanan': 'View All Services',
+  'Lihat detail layanan': 'View service details',
 
   /* CTA blocks */
   'Mari Bekerja Sama': 'Let’s Work Together',
