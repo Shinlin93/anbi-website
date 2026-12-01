@@ -92,8 +92,7 @@ function buildServices() {
     .replace(/href="#about"/g, 'href="../#about"')
     .replace(/href="#clients"/g, 'href="../#clients"')
     .replace(/href="#why-anbi"/g, 'href="../#why-anbi"')
-    .replace(/href="#contact"/g, 'href="../#contact"')
-    .replace(/—/g, ',');
+    .replace(/href="#contact"/g, 'href="../#contact"');
   fs.mkdirSync(SERVICES_OUTPUT_DIR, { recursive: true });
   fs.writeFileSync(path.join(SERVICES_OUTPUT_DIR, 'index.html'), result);
   console.log(`✔ Built services/index.html (${(result.length / 1024).toFixed(0)} KB)`);
